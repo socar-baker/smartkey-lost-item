@@ -1,0 +1,15 @@
+{
+  "location": {
+    "address": "서울 성동구 성수동1가 685-700",
+    "detail": "지하 5층 14-16 구역, 20-22 구역",
+    "lat": 37.5443083,
+    "lng": 127.0440278,
+    "name": "아크로서울포레스트 D타워",
+    "photoUrl": "/smartkey-lost-item/images/car-location.png"
+  },
+  "vehicle": {
+    "imageUrl": "/smartkey-lost-item/images/car-polestar2.png",
+    "model": "[충전보장] 폴스타 2 롱레인지",
+    "plate": "12허 1234"
+  }
+}
